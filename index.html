@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ep.2 — Why Japanese People Run Away When You Ask for Directions</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:-apple-system,BlinkMacSystemFont,'Hiragino Sans',sans-serif;background:#f4f2ed;color:#1a1a18;max-width:860px;margin:0 auto;padding:28px 20px}
+
+.show-tag{font-size:11px;font-weight:700;color:#1D9E75;letter-spacing:.1em;margin-bottom:5px}
+.ep-eyebrow{font-size:12px;font-weight:700;color:#D85A30;letter-spacing:.06em;margin-bottom:6px}
+.ep-title{font-size:22px;font-weight:700;color:#1a1a18;line-height:1.3;margin-bottom:5px}
+.ep-sub{font-size:13px;color:#888;font-style:italic;line-height:1.6;margin-bottom:22px}
+
+.tabs{display:flex;gap:0;border-bottom:2px solid #d8d4cc}
+.tab{font-family:inherit;font-size:12px;font-weight:600;padding:9px 18px;cursor:pointer;color:#aaa;border:none;border-bottom:2px solid transparent;margin-bottom:-2px;background:none;transition:all .15s}
+.tab.on{color:#1a1a18;border-bottom-color:#1D9E75}
+.lp{display:none;padding-top:24px}.lp.on{display:block}
+
+.joke-map{background:#fff;border:1px solid #dedad3;border-radius:10px;padding:14px 16px;margin-bottom:24px}
+.jm-label{font-size:10px;font-weight:700;color:#aaa;letter-spacing:.08em;margin-bottom:10px}
+.jm-row{display:flex;gap:10px;margin-bottom:7px;align-items:flex-start}
+.jm-n{font-size:11px;font-weight:700;color:#D85A30;min-width:20px;flex-shrink:0;padding-top:1px}
+.jm-time{font-size:11px;color:#aaa;min-width:72px;flex-shrink:0;padding-top:1px}
+.jm-text{font-size:12px;color:#555;line-height:1.55}
+.jm-text em{color:#1a1a18;font-style:normal;font-weight:600}
+
+.vn{background:#fff;border-left:4px solid #D85A30;border-radius:0 8px 8px 0;padding:12px 16px;margin-bottom:22px}
+.vn-label{font-size:10px;font-weight:700;color:#D85A30;letter-spacing:.08em;margin-bottom:5px}
+.vn-text{font-size:12px;color:#444;line-height:1.75}
+.vn-text strong{color:#1a1a18}
+
+.hook-box{border:2px solid #D85A30;border-radius:12px;overflow:hidden;margin-bottom:28px}
+.hook-header{background:#D85A30;padding:10px 20px;display:flex;align-items:baseline;gap:12px}
+.hook-badge{font-size:11px;font-weight:700;color:#fff;letter-spacing:.06em}
+.hook-why{font-size:11px;color:#ffd0b8;font-style:italic}
+.hook-body{background:#fff;padding:22px 24px}
+
+.seg{margin-bottom:28px}
+.sh{display:flex;gap:10px;align-items:flex-start;margin-bottom:10px}
+.bar{width:4px;min-height:40px;border-radius:2px;flex-shrink:0;margin-top:3px}
+.sm{flex:1}
+.st-time{font-size:10px;font-weight:700;color:#aaa;letter-spacing:.06em;margin-bottom:2px}
+.st-label{font-size:13px;font-weight:700;color:#1a1a18;margin-bottom:2px}
+.st-dir{font-size:11px;color:#888;font-style:italic;line-height:1.55}
+
+.sc{background:#fff;border:1px solid #dedad3;border-radius:12px;padding:22px 24px}
+.sc.jp{font-family:'Hiragino Mincho ProN','Yu Mincho',Georgia,serif}
+
+.s{margin-bottom:20px}.s:last-child{margin-bottom:0}
+.l{display:block;font-size:14.5px;line-height:2.05;color:#1a1a18}
+.l.jp{font-size:15.5px;line-height:2.25;letter-spacing:.025em}
+.l.soft{color:#999;font-size:13px}
+.l.soft.jp{color:#999;font-size:14px}
+.l.em{font-weight:600;font-size:15.5px}
+.l.em.jp{font-weight:600;font-size:17px}
+
+.joke{background:#fffbf0;border-left:3px solid #e8c84a;border-radius:0 6px 6px 0;padding:10px 14px;margin:10px 0}
+.joke-tag{font-size:9px;font-weight:700;color:#a08010;letter-spacing:.08em;margin-bottom:5px}
+
+.p{display:inline-block;font-size:10px;color:#7F77DD;background:#EEEDFE;border:1px solid #AFA9EC;border-radius:4px;padding:0 6px;margin:0 2px;vertical-align:middle}
+.dv{border:none;border-top:1px solid #ece9e2;margin:18px 0}
+.note{margin-top:10px;padding:9px 13px;background:#fffbf0;border:1px solid #e0d060;border-radius:7px;font-size:11px;color:#7a6010;line-height:1.65}
+
+.pull{margin-top:14px;padding:16px 20px;background:#E1F5EE;border-left:4px solid #1D9E75;border-radius:0 10px 10px 0}
+.pull-label{font-size:10px;font-weight:700;color:#085041;letter-spacing:.08em;margin-bottom:6px}
+.pull-text{font-size:14px;color:#04342C;line-height:1.95;font-style:italic}
+.pull-text.jp{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:15px}
+
+.callback{background:#f0ede8;border:1px solid #d8d4cc;border-radius:8px;padding:10px 14px;margin-bottom:20px;font-size:12px;color:#666;line-height:1.6}
+.callback strong{color:#1a1a18}
+</style>
+</head>
+<body>
+
+<div class="show-tag">THE QUESTION BEHIND JAPAN</div>
+<div class="ep-eyebrow">EPISODE 2 · 25 MIN · WITH JOKES</div>
+<div class="ep-title">Why Japanese people run away when you ask for directions</div>
+<div class="ep-sub">— it's not rudeness. It's not shyness. It's grammar.</div>
+
+<div class="tabs">
+  <button class="tab on" onclick="show('en',this)">English</button>
+  <button class="tab" onclick="show('jp',this)">日本語</button>
+</div>
+
+<!-- ========== ENGLISH ========== -->
+<div class="lp on" id="en">
+
+<div class="callback">
+  <strong>Ep.1からの接続：</strong>Ep.1エンドで「meiwaku——他人への迷惑になっているという感覚専用の言葉がある」と触れた。Ep.2はそのmeiwakuが生まれる言語的土台の話。聴いていなくても成立するが、聴いていると「あ、あの話の続きだ」という発見がある。
+</div>
+
+<div class="joke-map">
+  <div class="jm-label">JOKE MAP — 5つの配置</div>
+  <div class="jm-row"><div class="jm-n">①</div><div class="jm-time">02:00頃</div><div class="jm-text">「They vanish」直後——<em>「くしゃみで謝る人が、これだけ逃げる」</em></div></div>
+  <div class="jm-row"><div class="jm-n">②</div><div class="jm-time">05:30頃</div><div class="jm-text">「英語が苦手」説否定後——<em>「日本語で話しても逃げられる」</em></div></div>
+  <div class="jm-row"><div class="jm-n">③</div><div class="jm-time">09:30頃</div><div class="jm-text">「The verb changes」3回後——<em>「英語はみんなに『hey』と言う」</em></div></div>
+  <div class="jm-row"><div class="jm-n">④</div><div class="jm-time">16:00頃</div><div class="jm-text">名刺交換の話後——<em>「load-bearing architecture」</em></div></div>
+  <div class="jm-row"><div class="jm-n">⑤</div><div class="jm-time">23:30頃</div><div class="jm-text">次回フック——<em>「経済学者は日本の会議に出たことがない」</em></div></div>
+</div>
+
+<div class="vn">
+  <div class="vn-label">VOICE — Ep.2全体の呼吸</div>
+  <div class="vn-text">Ep.1より少し親密に。「あなたの怒りは正しかった」と認めてから始める。リスナーが経験した実際の場面を<strong>「一緒に思い出す」</strong>感覚。ジョークはEp.1と同じ——声のトーンを変えない、置いて去る。Joke ③の「filing system」は少し速めに言い切る。スピードが笑いを作る。</div>
+</div>
+
+<!-- HOOK -->
+<div class="hook-box">
+  <div class="hook-header">
+    <div class="hook-badge">⏱ 最初の60秒</div>
+    <div class="hook-why">怒りを共感してから謎に変える——「あなたも経験したはず」から入る</div>
+  </div>
+  <div class="hook-body">
+    <div class="s">
+      <span class="l">Okay, so — you've been there. Or you know someone who has.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">You're in Japan. You're lost.</span>
+      <span class="l">You spot someone nearby —</span>
+      <span class="l">perfectly ordinary, calm, just standing there.</span>
+      <span class="l">You take a few steps toward them,</span>
+      <span class="l">you start to say excuse me —</span>
+    </div>
+    <div class="s">
+      <span class="l">And they're gone. <span class="p">2 sec</span></span>
+    </div>
+    <div class="s">
+      <span class="l">Not rude. Not running.</span>
+      <span class="l">Just — suddenly, urgently somewhere else.</span>
+      <span class="l">Phone out. Turning a corner. Vanished.</span>
+    </div>
+    <div class="s">
+      <span class="l">And you're left standing there.</span>
+      <span class="l">A little confused. A little offended, honestly.</span>
+      <span class="l">Like — what was that? <span class="p">2 sec</span></span>
+    </div>
+    <div class="s">
+      <span class="l">I hear you. That feeling is completely valid.</span>
+      <span class="l">And today — we're going to figure out what's actually happening.</span>
+      <span class="l">Because the answer is not what you think.</span>
+      <span class="l">And once you understand it,</span>
+      <span class="l">you're never going to see that person the same way again.</span>
+    </div>
+  </div>
+</div>
+<div class="note">🎙 「I hear you. That feeling is completely valid.」——本当にリスナーの側に立って言う。「Because the answer is not what you think.」はゆっくり、確信を持って。BGMここから。</div>
+
+<!-- STEP 1 — CONTRADICTION + JOKE 1 -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#D85A30"></div>
+    <div class="sm">
+      <div class="st-time">01:00 – 03:30 · THE CONTRADICTION + Joke ①</div>
+      <div class="st-label">矛盾の提示——「くしゃみで謝る人が逃げる」</div>
+      <div class="st-dir">日本人の礼儀正しさを並べた直後にJoke ①を入れる。矛盾が際立った瞬間に笑いを乗せる。</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">Because here's what makes this so confusing.</span>
+      <span class="l">By every other measure —</span>
+      <span class="l">Japanese people are extraordinarily considerate.</span>
+    </div>
+    <div class="s">
+      <span class="l">They return wallets with every yen inside.</span>
+      <span class="l">They bow when a train door closes, even to an empty platform.</span>
+      <span class="l">They stand on the correct side of the escalator.</span>
+      <span class="l">They apologize when they sneeze near you.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ①</div>
+      <span class="l" style="color:#4a3c00">Which, if you think about it,</span>
+      <span class="l" style="color:#4a3c00">is an impressive level of commitment to avoidance</span>
+      <span class="l" style="color:#4a3c00">for someone who apologizes when they sneeze.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">And yet — ask for directions.</span>
+      <span class="l">And they evaporate. <span class="p">2 sec</span></span>
+    </div>
+    <div class="s">
+      <span class="l">This is one of the most common complaints</span>
+      <span class="l">foreigners have about Japan.</span>
+      <span class="l">And I think the reason most explanations get it wrong</span>
+      <span class="l">is that they stop too early.</span>
+      <span class="l">They find the surface answer and call it done.</span>
+    </div>
+  </div>
+  <div class="note">🎙 Joke ①は「apologizes when they sneeze.」の直後、間を置かずに続ける。笑いが来るのを待たない——それがこのシリーズのスタイル。「evaporate」はゆっくり、味わうように。</div>
+</div>
+
+<!-- STEP 2 — OBVIOUS ANSWER DENIED + JOKE 2 -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#D85A30"></div>
+    <div class="sm">
+      <div class="st-time">03:30 – 07:00 · OBVIOUS ANSWER DENIED + Joke ②</div>
+      <div class="st-label">「英語が苦手」説——先出しして、静かに壊す</div>
+      <div class="st-dir">Joke ②は「英語が苦手」説を否定した直後。「日本語でも逃げられる」という事実に自虐的なユーモアを乗せる。</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">The obvious answer: English anxiety.</span>
+      <span class="l">Japan has a reputation for it.</span>
+      <span class="l">People panic when they hear a foreign language.</span>
+      <span class="l">And honestly? That's part of it. I won't deny that.</span>
+    </div>
+    <div class="s">
+      <span class="l">But here's what always bothered me about that explanation.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">This happens even when you speak Japanese.</span>
+      <span class="l">People who've studied for years —</span>
+      <span class="l">good pronunciation, correct grammar, natural phrasing —</span>
+      <span class="l">they approach someone in Japanese.</span>
+      <span class="l">And the person still drifts away.</span>
+      <span class="l">Still suddenly busy. Still gone.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ②</div>
+      <span class="l" style="color:#4a3c00">Which is somehow more demoralizing</span>
+      <span class="l" style="color:#4a3c00">than just being ignored because of English.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">And it goes the other way too.</span>
+      <span class="l">Japanese people who've lived abroad for years —</span>
+      <span class="l">fluent in English, completely comfortable —</span>
+      <span class="l">they'll quietly admit they've done this themselves.</span>
+      <span class="l">Even when approached in Japanese.</span>
+      <span class="l">Even in their own city. Even in their own language.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">So it's not the language barrier.</span>
+      <span class="l">Or — not just that.</span>
+      <span class="l">Something deeper is happening.</span>
+      <span class="l">And to find it, we need to look at</span>
+      <span class="l">the architecture of the Japanese language itself.</span>
+      <span class="l">Not the words. The structure underneath the words.</span>
+    </div>
+  </div>
+  <div class="note">🎙 Joke ②は短く、さらっと。「than just being ignored because of English.」で軽く笑みを含んで終わる。共感の笑い——リスナーが「わかる」と思う瞬間。</div>
+</div>
+
+<!-- STEP 3 — THE GRAMMAR + JOKE 3 -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#7F77DD"></div>
+    <div class="sm">
+      <div class="st-time">07:00 – 13:00 · THE GRAMMAR IMAGE + Joke ③</div>
+      <div class="st-label">「動詞が変わる」——一緒に体験する + 「filing system」</div>
+      <div class="st-dir">「The verb changes」を3回繰り返した直後にJoke ③を入れる。繰り返しのリズムが笑いへの助走になる。「filing system」は少し速めに言い切る。</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">Okay. Try this with me.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">In English —</span>
+      <span class="l">when you want to say something to someone,</span>
+      <span class="l">the words stay the same regardless of who they are.</span>
+      <span class="l">"Excuse me" to a stranger on the street.</span>
+      <span class="l">"Excuse me" to your CEO.</span>
+      <span class="l">"Excuse me" to a five-year-old.</span>
+      <span class="l">Same words. The relationship is implied, or added separately.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">In Japanese —</span>
+      <span class="l">the relationship is built into the verb itself.</span>
+      <span class="l">Not added on top. Built in. At the grammar level.</span>
+    </div>
+    <div class="s">
+      <span class="l">You're talking to someone above you in status —</span>
+      <span class="l">the verb changes. <span class="p">1 sec</span></span>
+      <span class="l">You're talking to someone below you —</span>
+      <span class="l">the verb changes. <span class="p">1 sec</span></span>
+      <span class="l">You're not sure which one they are —</span>
+      <span class="l">the verb changes. <span class="p">2 sec</span></span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ③</div>
+      <span class="l" style="color:#4a3c00">English just says "hey" to everyone.</span>
+      <span class="l" style="color:#4a3c00">Japanese has a whole filing system</span>
+      <span class="l" style="color:#4a3c00">before the sentence can even begin.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">And here's what that actually means in practice.</span>
+      <span class="l">In Japanese — you cannot correctly form a sentence</span>
+      <span class="l">until you know who you're talking to.</span>
+      <span class="l">Not what you want to say.</span>
+      <span class="l">Who. <span class="p">2 sec</span></span>
+    </div>
+    <div class="dv"></div>
+    <div class="s">
+      <span class="l">Now — a foreigner walks up to you on the street.</span>
+      <span class="l">Stranger. Unreadable. Outside every social framework you know.</span>
+      <span class="l">And in the split second before you respond —</span>
+      <span class="l">your brain is running a calculation</span>
+      <span class="l">that an English speaker's brain never has to run.</span>
+    </div>
+    <div class="s">
+      <span class="l">Who is this person?</span>
+      <span class="l">What's their status relative to mine?</span>
+      <span class="l">How old are they? What register do I use?</span>
+      <span class="l">Which form of the verb?</span>
+    </div>
+    <div class="s">
+      <span class="l">And with a foreign stranger —</span>
+      <span class="l">there are no answers.</span>
+      <span class="l">No cues. No shared context. No floor to stand on.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">They're not running from you.</span>
+      <span class="l">They're running from a sentence</span>
+      <span class="l">they don't know how to finish. <span class="p">3 sec</span></span>
+    </div>
+    <div class="s">
+      <span class="l">Does that change how it felt? <span class="p">2 sec</span></span>
+      <span class="l">I think it might.</span>
+    </div>
+  </div>
+  <div class="note">🎙 「They're running from a sentence they don't know how to finish.」——ここが論理ジャンプの着地点。一語ずつ、石を置くように。その後3秒の完全な沈黙が必須。「Does that change how it felt?」は本当に問う。</div>
+</div>
+
+<!-- STEP 4 — DIMENSION JUMP + JOKE 4 -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#1D9E75"></div>
+    <div class="sm">
+      <div class="st-time">13:00 – 20:00 · DIMENSION JUMP + Joke ④</div>
+      <div class="st-label">「言語が関係性そのもの」——美しさの着地 + 名刺交換ジョーク</div>
+      <div class="st-dir">Joke ④は名刺交換の説明の直後。「小話」の後に美しさの着地が来る——笑いがクッションになり、結論が柔らかく深く刺さる。</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">And here's the part I actually love about this.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">In English, the default sentence starts with I.</span>
+      <span class="l">I want. I think. I need.</span>
+      <span class="l">The self is the starting point.</span>
+      <span class="l">The other person is — the destination.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">In Japanese — the sentence can't even begin</span>
+      <span class="l">until the other person is established.</span>
+      <span class="l">Not just acknowledged — established.</span>
+      <span class="l">Who are you? Where do you sit in the world relative to me?</span>
+      <span class="l">Only then — do the words exist. <span class="p">2 sec</span></span>
+    </div>
+    <div class="s">
+      <span class="l">Think about what that means.</span>
+      <span class="l">In Japanese — you don't speak and then relate.</span>
+      <span class="l">You relate — and then speak.</span>
+      <span class="l">Every sentence is already an act of recognition.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">This is why, when two Japanese people meet for the first time,</span>
+      <span class="l">they exchange business cards.</span>
+      <span class="l">They ask about positions, affiliations, seniority.</span>
+      <span class="l">They take several minutes to establish who each person is.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ④</div>
+      <span class="l" style="color:#4a3c00">In English, we'd call this "small talk."</span>
+      <span class="l" style="color:#4a3c00">In Japanese, it's load-bearing architecture.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">Only once that structure is in place —</span>
+      <span class="l">does the conversation begin.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">And in that moment —</span>
+      <span class="l">the language isn't just describing the relationship.</span>
+      <span class="l">The language is the relationship.</span>
+      <span class="l">The words live between them,</span>
+      <span class="l">shaped by both of them,</span>
+      <span class="l">impossible without both of them.</span>
+      <span class="p">3 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">That person who walked away from you on the street —</span>
+      <span class="l">they weren't being rude to you.</span>
+      <span class="l">They were living inside a language</span>
+      <span class="l">that asks more of connection</span>
+      <span class="l">than most of us ever thought to ask.</span>
+      <span class="p">3 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">Kind of changes things, right? <span class="p">2 sec</span></span>
+    </div>
+  </div>
+  <div class="note">🎙 Joke ④は「In Japanese, it's load-bearing architecture.」を少し速めに、でも確信を持って。その後の「Only once that structure is in place —」で静かに戻る。笑いから美しさへのシフトがこの回の最大の演出。「The words live between them, shaped by both of them, impossible without both of them.」——一語ずつ、置くように。</div>
+</div>
+
+<!-- CLOSING -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#5a5a58"></div>
+    <div class="sm">
+      <div class="st-time">20:00 – 23:00 · CLOSING</div>
+      <div class="st-label">持ち帰る一文</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">Alright. Here's what you're taking home today.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">Next time someone tells you</span>
+      <span class="l">that Japanese people are cold,</span>
+      <span class="l">or awkward, or bad at talking to foreigners —</span>
+      <span class="l">you can tell them:</span>
+    </div>
+    <div class="s">
+      <span class="l">In Japanese, you can't speak</span>
+      <span class="l">until you know who you're speaking to.</span>
+      <span class="l">The language doesn't allow it.</span>
+      <span class="p">1 sec</span>
+      <span class="l">They weren't ignoring you.</span>
+      <span class="l">They were waiting for you to become</span>
+      <span class="l">someone they could speak to.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l soft">I'm Tet. This is The Question Behind Japan.</span>
+      <span class="l soft">Thanks for being here.</span>
+    </div>
+  </div>
+</div>
+
+<!-- NEXT + JOKE 5 -->
+<div class="seg">
+  <div class="sh">
+    <div class="bar" style="background:#2a2a28"></div>
+    <div class="sm">
+      <div class="st-time">23:00 – 25:00 · NEXT WEEK + Joke ⑤</div>
+      <div class="st-label">謎だけ残す——「経済学者は日本の会議に出たことがない」</div>
+      <div class="st-dir">Joke ⑤は次回フックの最後に。笑いで終わるが、その後の余韻が次回への期待を残す。</div>
+    </div>
+  </div>
+  <div class="sc">
+    <div class="s">
+      <span class="l">Okay — before you go.</span>
+    </div>
+    <div class="s">
+      <span class="l">Japan has the longest working hours in the developed world.</span>
+      <span class="l">And one of the lowest productivities per hour.</span>
+      <span class="l">Same country. Same offices. Same people.</span>
+      <span class="p">1 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">These two facts are not a contradiction.</span>
+      <span class="l">They are the same fact.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ⑤</div>
+      <span class="l" style="color:#4a3c00">Economists call this a paradox.</span>
+      <span class="l" style="color:#4a3c00">I think economists have never sat in a Japanese meeting.</span>
+      <span class="p">2 sec</span>
+    </div>
+    <div class="s">
+      <span class="l">That's next week.</span>
+      <span class="l">I'll see you then.</span>
+    </div>
+  </div>
+  <div class="note">🎙 「I think economists have never sat in a Japanese meeting.」——さらっと、確信を持って。笑いを取りにいかない。その後の「That's next week.」は静かに、短く。最後の「I'll see you then.」はマイクに近く、小さく。エンドBGMなし。</div>
+</div>
+
+<div class="pull">
+  <div class="pull-label">EPISODE CORE — 持ち帰る核心</div>
+  <div class="pull-text">"In Japanese, you can't speak until you know who you're speaking to. They weren't ignoring you. They were waiting for you to become someone they could speak to."</div>
+</div>
+
+</div><!-- /en -->
+
+<!-- ========== JAPANESE ========== -->
+<div class="lp" id="jp">
+
+<div class="vn">
+  <div class="vn-label">日本語版 VOICE DIRECTION</div>
+  <div class="vn-text">Substack補足テキスト・SNSキャプション用。<strong>「〜だよね」「〜じゃない？」「ここが好きなんだけど」</strong>で距離を縮める。ジョークは英語版と同じ位置、同じ温度。</div>
+</div>
+
+<!-- HOOK JP -->
+<div class="hook-box">
+  <div class="hook-header">
+    <div class="hook-badge">⏱ 最初の60秒</div>
+    <div class="hook-why">怒りを共感してから謎に変える</div>
+  </div>
+  <div class="hook-body">
+    <div class="s">
+      <span class="l jp">これ、体験したことある人、絶対いると思うんだけど。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本に来て、道に迷った。近くに人がいる。</span>
+      <span class="l jp">近づいて、すみません、って言おうとしたら——</span>
+    </div>
+    <div class="s">
+      <span class="l jp">いなくなった。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">失礼じゃない。走ってもいない。</span>
+      <span class="l jp">ただ——急に用事ができたみたいに。消えた。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">その気持ち、わかるよ。ちょっとムカつくよね。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">今日は、その謎を一緒に解明したいんだ。</span>
+      <span class="l jp">答えは思ってるものとは違う。</span>
+      <span class="l jp">わかると——その人への見方が、変わる。</span>
+    </div>
+  </div>
+</div>
+
+<!-- CONTRADICTION JP + JOKE 1 -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#D85A30"></div><div class="sm"><div class="st-time">01:00 – 03:30 · 矛盾の提示 + Joke ①</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">これが混乱する理由はね——</span>
+      <span class="l jp">他のことでは、日本人ってものすごく親切だから。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">財布を届ける。電車が去った後もお辞儀する。</span>
+      <span class="l jp">エスカレーターの正しい側に立つ。</span>
+      <span class="l jp">くしゃみしても謝る。<span class="p">1秒</span></span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ①</div>
+      <span class="l jp" style="color:#4a3c00">くしゃみで謝る人が——</span>
+      <span class="l jp" style="color:#4a3c00">これだけ徹底的に逃げる。</span>
+      <span class="l jp" style="color:#4a3c00">これは、かなりの覚悟だよ。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">でも道を聞くと、消える。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">ほとんどの説明は、ここで止まってる。</span>
+      <span class="l jp">表面の答えを見つけて、終わりにしてしまう。</span>
+      <span class="l jp">でも、もっと深いところに理由がある。</span>
+    </div>
+  </div>
+</div>
+
+<!-- OBVIOUS ANSWER JP + JOKE 2 -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#D85A30"></div><div class="sm"><div class="st-time">03:30 – 07:00 · 「英語が苦手」説の否定 + Joke ②</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">明快な答えは——英語への不安だよね。</span>
+      <span class="l jp">日本はそういう評判がある。</span>
+      <span class="l jp">外国語が聞こえるとパニックになる。</span>
+      <span class="l jp">それは、部分的には本当だと思う。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">でも——いつも気になってたことがあって。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">これ、日本語で話しても起きるんだよ。</span>
+      <span class="l jp">何年も勉強した人——発音も文法も自然な人——が</span>
+      <span class="l jp">日本語で話しかける。</span>
+      <span class="l jp">それでも相手は、ふわっとどこかへ行く。<span class="p">1秒</span></span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ②</div>
+      <span class="l jp" style="color:#4a3c00">英語だから逃げられるより、</span>
+      <span class="l jp" style="color:#4a3c00">日本語で逃げられる方が、</span>
+      <span class="l jp" style="color:#4a3c00">なんかもっとへこむよね。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">逆のパターンもある。</span>
+      <span class="l jp">海外に長く住んでいる日本人——英語が流暢で、慣れている——</span>
+      <span class="l jp">彼らも、自分がやったことがあると静かに認める。</span>
+      <span class="l jp">日本語で話しかけられても。自分の街でも。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">だから言語の壁じゃない。</span>
+      <span class="l jp">もっと深いところにある。</span>
+      <span class="l jp">日本語という言語の構造そのものに、理由がある。</span>
+    </div>
+  </div>
+</div>
+
+<!-- GRAMMAR JP + JOKE 3 -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#7F77DD"></div><div class="sm"><div class="st-time">07:00 – 13:00 · 敬語の構造 + Joke ③</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">ちょっとやってみてほしいんだけど。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">英語で誰かに話しかけるとき、言葉は変わらない。</span>
+      <span class="l jp">見知らぬ人への「excuse me」も、</span>
+      <span class="l jp">社長への「excuse me」も、</span>
+      <span class="l jp">5歳の子への「excuse me」も——同じ言葉。</span>
+      <span class="l jp">関係性は後から加える、か、省略する。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本語では——関係性が動詞そのものに組み込まれている。</span>
+      <span class="l jp">上の人に話す——動詞が変わる。<span class="p">1秒</span></span>
+      <span class="l jp">下の人に話す——動詞が変わる。<span class="p">1秒</span></span>
+      <span class="l jp">どちらかわからない——動詞が、変わる。<span class="p">2秒</span></span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ③</div>
+      <span class="l jp" style="color:#4a3c00">英語はみんなに「hey」って言う。</span>
+      <span class="l jp" style="color:#4a3c00">日本語は、文章が始まる前に</span>
+      <span class="l jp" style="color:#4a3c00">ファイリングシステム全体を動かす。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">つまり日本語では——誰に話しているかわかるまで、</span>
+      <span class="l jp">正しく文章を作れない。</span>
+      <span class="l jp">何を言いたいかじゃなくて、誰に。<span class="p">2秒</span></span>
+    </div>
+    <div class="dv"></div>
+    <div class="s">
+      <span class="l jp">外国人が近づいてくる。</span>
+      <span class="l jp">見知らぬ人。読めない。知っている社会的文脈の外にいる。</span>
+      <span class="l jp">その人が返答しようとする0.1秒に——</span>
+      <span class="l jp">英語話者の脳には走らない計算が走る。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">この人は誰？</span>
+      <span class="l jp">自分との関係はどこ？</span>
+      <span class="l jp">どの言葉遣いを使うべきか？</span>
+    </div>
+    <div class="s">
+      <span class="l jp">外国人の見知らぬ人には——答えがない。</span>
+      <span class="l jp">手がかりがない。共通の文脈がない。立つ床がない。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">あなたから逃げていたんじゃない。</span>
+      <span class="l jp">完成できない文章から、逃げていたんだ。<span class="p">3秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">ちょっと、感じ方変わらない？<span class="p">2秒</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- LANDING JP + JOKE 4 -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#1D9E75"></div><div class="sm"><div class="st-time">13:00 – 20:00 · 結論と美しさの着地 + Joke ④</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">で、ここが僕が好きなところなんだけど。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">英語では、文章は「私」から始まる。</span>
+      <span class="l jp">自分が出発点で、相手はその後。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本語では——相手が確立するまで、言葉が生まれない。</span>
+      <span class="l jp">あなたは誰？私との関係はどこ？</span>
+      <span class="l jp">それがわかって、初めて言葉が存在できる。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本人が初対面のとき、名刺を交換して、</span>
+      <span class="l jp">立場や所属を確認し合うのって——</span>
+      <span class="l jp">何分もかけてやるよね。</span>
+      <span class="p">1秒</span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ④</div>
+      <span class="l jp" style="color:#4a3c00">英語なら「small talk」って言うところ。</span>
+      <span class="l jp" style="color:#4a3c00">日本語では、荷重を支える基礎工事だ。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">その構造が整って、ようやく会話が始まる。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">そのとき——言葉は関係性を描写してるんじゃない。</span>
+      <span class="l jp">言葉が、関係性そのものになってる。</span>
+      <span class="l jp">二人の間に生まれて、二人によって形を持ち、</span>
+      <span class="l jp">二人なしには存在できない。<span class="p">3秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">あなたの前から消えたあの人は——失礼だったんじゃない。</span>
+      <span class="l jp">つながりに、あなたよりずっと多くを求める言語の中で</span>
+      <span class="l jp">生きていただけだ。<span class="p">3秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">ちょっと変わらない、その人への見方。<span class="p">2秒</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- CLOSING JP -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#5a5a58"></div><div class="sm"><div class="st-time">20:00 – 23:00 · クロージング</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">今日持って帰ってほしいのはこれ。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">次に誰かが、日本人は会話が苦手だと言ったら——こう伝えられる。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本語では、誰に話しているかわかるまで、話し始められない。</span>
+      <span class="l jp">言語がそれを許さない。<span class="p">1秒</span></span>
+      <span class="l jp">あなたを無視してたんじゃない。</span>
+      <span class="l jp">あなたが、話しかけられる誰かに</span>
+      <span class="l jp">なるのを待ってたんだ。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp soft">Tetです。「The Question Behind Japan」</span>
+      <span class="l jp soft">今日もありがとう。</span>
+    </div>
+  </div>
+</div>
+
+<!-- NEXT JP + JOKE 5 -->
+<div class="seg">
+  <div class="sh"><div class="bar" style="background:#2a2a28"></div><div class="sm"><div class="st-time">23:00 – 25:00 · 次回 + Joke ⑤</div></div></div>
+  <div class="sc jp">
+    <div class="s">
+      <span class="l jp">行く前に——来週。</span>
+    </div>
+    <div class="s">
+      <span class="l jp">日本は先進国で最も労働時間が長い。</span>
+      <span class="l jp">そして一時間あたりの生産性は、先進国で最も低い水準にある。</span>
+      <span class="l jp">同じ国。同じオフィス。同じ人たち。<span class="p">1秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">この二つの事実は矛盾していない。</span>
+      <span class="l jp">同じ事実だ。<span class="p">2秒</span></span>
+    </div>
+    <div class="joke">
+      <div class="joke-tag">JOKE ⑤</div>
+      <span class="l jp" style="color:#4a3c00">経済学者はこれを「パラドックス」と呼ぶ。</span>
+      <span class="l jp" style="color:#4a3c00">経済学者は日本の会議に出たことがないんだと思う。<span class="p">2秒</span></span>
+    </div>
+    <div class="s">
+      <span class="l jp">来週、説明する。</span>
+      <span class="l jp">また来週。</span>
+    </div>
+  </div>
+  <div class="note">🎙 「また来週。」の後、2秒の完全な沈黙。エンドBGMなし。余韻のまま終わる。</div>
+</div>
+
+<div class="pull">
+  <div class="pull-label">EPISODE CORE — 持ち帰る核心（日本語）</div>
+  <div class="pull-text jp">「日本語では、誰に話しているかわかるまで、話し始められない。あなたを無視してたんじゃない。あなたが、話しかけられる誰かになるのを待ってたんだ。」</div>
+</div>
+
+</div><!-- /jp -->
+
+<script>
+function show(id,btn){
+  document.querySelectorAll('.tab').forEach(t=>t.classList.remove('on'));
+  document.querySelectorAll('.lp').forEach(p=>p.classList.remove('on'));
+  btn.classList.add('on');
+  document.getElementById(id).classList.add('on');
+}
+</script>
+</body>
+</html>
